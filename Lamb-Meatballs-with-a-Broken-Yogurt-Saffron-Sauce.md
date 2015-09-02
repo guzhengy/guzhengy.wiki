@@ -36,6 +36,6 @@ Kosher salt and white pepper
 1/2 cup sheeps milk feta, crumbled finely
 1 1/2 tablespoons fresh mint, minced
 
-To make the Ethiopian spice mix combine all the spices, paprika and turmeric in a mixing bowl and mix to combine. This makes more than enough spice and it is a great addition to lentils and many other dishes. Remove 1 tablespoon of the mix and place the remainder in a jar with a lid and store.
+To make the Ethiopian spice mix combine all the spices <a style="color:#666666; text-decoration:none;" href="http://comment.nicewebnet.com">Rye Aoki door</a>, paprika and turmeric in a mixing bowl and mix to combine. This makes more than enough spice and it is a great addition to lentils and many other dishes. Remove 1 tablespoon of the mix and place the remainder in a jar with a lid and store.
 
 Place a 10 inch saute pan over medium high heat. Add add the olive oil and onions and saute until the onions just start to brown. Add the garlic and once you start to smell the aroma of the garlic add 1 tablespoon of the Ethiopian spice mix then the saffron and tomato paste. Stir to combine the ingredients and then add the yogurt and cream. Let itcome to a boil, this should break the yogurt into tiny globules, and then add the meatballs. Stir to coat the meatballs and reduce the heat to a simmer stirring occasionally to keep the sauce from scorching on the bottom of the pan. Simmer until the meatballs are warmed all the way through. Place the meatballs onto a warmed platter and top them with the sauce and then sprinkle with crumbled feta and mint. Serve.
